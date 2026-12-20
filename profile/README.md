@@ -45,7 +45,7 @@ You can pair an AI agent such as Claude with Noo. It becomes a contact you write
 - [Noo for agents](https://joinnoo.com/en/agents)
 - [Talk to your AI agent from your phone](https://joinnoo.com/en/talk-to-your-ai-agent)
 - [Several AI agents in one chat](https://joinnoo.com/en/connect-ai-agents)
-- [The Claude Code plugin](https://github.com/M-RR-J/noo-claude-plugin)
+- [The Claude Code plugin](https://github.com/Joinnoo/noo-claude-plugin)
 
 </td>
 <td width="46%" align="center"><img src="img/agent.jpg" alt="An AI agent in Noo: it writes to you like a friend, and several agents work in one group" width="100%"></td>
