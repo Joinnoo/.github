@@ -1,16 +1,28 @@
+<h1 align="center">Noo: Share Privately</h1>
+
+<p align="center"><b>Noo is a free app to share photos and messages with your family and friends, in private circles: end-to-end encrypted, with no ads and no tracking.</b><br>
+Noo est une appli gratuite pour partager photos et messages avec votre famille et vos amis, dans des cercles privés : chiffrée de bout en bout, sans pub ni pistage.</p>
+
+<h3 align="center"><a href="https://joinnoo.com/en">English: joinnoo.com/en</a> &nbsp;·&nbsp; <a href="https://joinnoo.com/fr">Français : joinnoo.com/fr</a></h3>
+
+<p align="center">
+  <a href="https://apps.apple.com/app/id6828561761"><img src="img/appstore-en.svg" alt="Download on the App Store" height="56"></a>
+  &nbsp;
+  <a href="https://apps.apple.com/fr/app/id6828561761"><img src="img/appstore-fr.svg" alt="Télécharger dans l'App Store" height="56"></a>
+</p>
+
+<p align="center"><b>Android:</b> <a href="https://joinnoo.com/en/beta-android">joinnoo.com/en/beta-android</a> · <a href="https://joinnoo.com/fr/beta-android">en français</a></p>
+
 <p align="center"><a href="https://joinnoo.com"><img src="img/banner.png" alt="Noo: a social network with no one in between" width="100%"></a></p>
 
-**Noo** is a small, private social app for iPhone and Android. You see the photos and messages of the people you chose, in **circles**: family, friends, the club.
+Noo is a small, private social app for iPhone and Android. You see the photos and messages of the people you chose, in **circles**: family, friends, the club.
 Everything in a circle is **end-to-end encrypted**. Home shows what reached you, newest first, and nothing else: there are no ads, no tracking, no suggested posts and no endless scroll.
 Noo is designed in Europe, and your data stays in Europe.
 
 <p align="center">
-  <a href="https://joinnoo.com"><b>joinnoo.com</b></a> ·
-  <a href="https://apps.apple.com/app/id6828561761">App Store</a> ·
-  <a href="https://joinnoo.com/en/beta-android">Android</a> ·
   <a href="https://joinnoo.com/en/what-noo-doesnt-do">What Noo doesn't do</a> ·
-  <a href="https://joinnoo.com/en/security">Security</a> ·
-  <a href="https://joinnoo.com/fr">En français</a>
+  <a href="https://joinnoo.com/en/alternatives">Noo as an alternative to WhatsApp, Instagram…</a> ·
+  <a href="https://joinnoo.com/en/security">Security</a>
 </p>
 
 <p align="center"><img src="img/app-en.jpg" alt="Noo on iPhone: Home, a family chat, a circle and a shared album" width="100%"></p>
