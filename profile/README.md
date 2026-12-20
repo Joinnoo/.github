@@ -17,7 +17,7 @@ Noo is designed in Europe, and your data stays in Europe.
 
 <table>
 <tr>
-<td width="38%" align="center"><img src="img/feed.gif" alt="Scrolling Home in Noo" width="240"></td>
+<td width="38%" align="center"><img src="img/feed.gif" alt="A tour of Noo: joining a circle, Home, posting, a photo to see once, a chat" width="240"></td>
 <td>
 
 ### Your circles, and nothing else
