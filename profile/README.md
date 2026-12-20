@@ -11,7 +11,7 @@ Noo est une appli gratuite pour partager photos et messages avec votre famille e
   <a href="https://apps.apple.com/fr/app/id6828561761"><img src="img/appstore-fr.svg" alt="Télécharger dans l'App Store" height="56"></a>
 </p>
 
-<p align="center"><b>Android:</b> <a href="https://joinnoo.com/en/beta-android">joinnoo.com/en/beta-android</a> · <a href="https://joinnoo.com/fr/beta-android">en français</a></p>
+<p align="center"><b>Android:</b> <a href="https://joinnoo.com/android">joinnoo.com/android</a></p>
 
 <p align="center"><a href="https://joinnoo.com"><img src="img/banner.png" alt="Noo: a social network with no one in between" width="100%"></a></p>
 
