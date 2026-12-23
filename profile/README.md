@@ -13,6 +13,8 @@ Noo est une appli gratuite pour partager photos et messages avec votre famille e
 
 <p align="center"><b>Android:</b> <a href="https://joinnoo.com/android">joinnoo.com/android</a></p>
 
+<p align="center"><a href="https://joinnoo.com"><img src="img/noo-v5.gif" alt="Noo, in the app: what your people are up to, their photos from Barcelona, Paris and London, newest first" width="320"></a></p>
+
 <p align="center"><a href="https://joinnoo.com"><img src="img/banner.png" alt="Noo: a social network with no one in between" width="100%"></a></p>
 
 Noo is a small, private social app for iPhone and Android. You see the photos and messages of the people you chose, in **circles**: family, friends, the club.
@@ -29,7 +31,7 @@ Noo is designed in Europe, and your data stays in Europe.
 
 <table>
 <tr>
-<td width="38%" align="center"><img src="img/feed.gif" alt="A tour of Noo: joining a circle, Home, posting, a photo to see once, a chat" width="240"></td>
+<td width="38%" align="center"><img src="img/home-en.jpg" alt="Noo's Home: a friend's photos from a Barcelona terrace, in the circle « The gang »" width="240"></td>
 <td>
 
 ### Your circles, and nothing else
